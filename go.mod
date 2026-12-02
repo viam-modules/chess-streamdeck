@@ -15,7 +15,7 @@ require (
 	github.com/golang/freetype v0.0.0-20170609003504-e2365dfdc4a0
 	github.com/mitchellh/mapstructure v1.5.0
 	go.uber.org/multierr v1.11.0
-	go.viam.com/rdk v1.17.0
+	go.viam.com/rdk v1.18.0
 	go.viam.com/test v1.2.5
 	golang.org/x/image v0.41.0
 )
